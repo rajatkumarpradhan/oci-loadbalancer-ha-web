@@ -1,0 +1,12 @@
+region           = "ap-mumbai-1"
+tenancy_ocid     = "ocid1.tenancy.oc1..examplechangeme"
+compartment_ocid = "ocid1.compartment.oc1..examplechangeme"
+alarm_email      = "you@example.com"
+image_ocid       = "ocid1.image.oc1..examplechangeme"
+availability_domains = ["kRHs:AP-MUMBAI-1-AD-1", "kRHs:AP-MUMBAI-1-AD-2"]
+
+# PLACEHOLDERS - not real key material. Supply real PEM content out of band
+# for an actual deployment; never commit a real private key.
+public_certificate_pem = "-----BEGIN CERTIFICATE-----\\nPLACEHOLDER\\n-----END CERTIFICATE-----"
+ca_certificate_pem     = "-----BEGIN CERTIFICATE-----\\nPLACEHOLDER\\n-----END CERTIFICATE-----"
+private_key_pem        = "-----BEGIN PRIVATE KEY-----\\nPLACEHOLDER\\n-----END PRIVATE KEY-----"
