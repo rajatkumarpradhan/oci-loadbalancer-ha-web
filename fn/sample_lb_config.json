@@ -1,0 +1,14 @@
+{
+  "_comment": "SIMULATED sample config, hand-written to demo the auditor. Not an exported OCI object.",
+  "shape": {"min_mbps": 10, "max_mbps": 100},
+  "backend_sets": [
+    {
+      "name": "web-backend-set",
+      "policy": "ROUND_ROBIN",
+      "health_checker": {"port": 8080, "url_path": "/health", "interval_ms": 10000, "timeout_in_millis": 3000, "retries": 3}
+    }
+  ],
+  "listeners": [
+    {"port": 443, "tls_protocols": ["TLSv1.2", "TLSv1.3"]}
+  ]
+}
